@@ -1,0 +1,5 @@
+{
+  "interstitialEvery": 4,
+  "interstitialGapMs": 180000,
+  "rewardAdFreeMs": 7200000
+}
